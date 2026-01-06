@@ -15,21 +15,6 @@
 
 2. Scanner QR Code dengan Kameran maupun alat scanner (Opsional)
 
-## Setup Project Kasir
-
-Perhatikan untuk menjalankan atau mensetup project ini.
-
-1. Buat database terlebih dahulu
-2. Konfigurasikan file .env dengan database yang telah dibuat
-3. Jalankan perintah `php artisan migrate` dan `php artisan db:seed` atau `php artisan migrate:fresh --seed` (untuk membuat data default pertama)
-4. Jalankan perintah `php artisan shield:generate --all` (untuk generate policy dari semua model)
-5. Jalankan perintah `php artisan shield:super-admin` (untuk menambahkan/assign role super_admin ke user tertentu)
-6. Jalankan perintah `php artisan storage:link`  untuk membuat symlink
-7. Jalankan perintah `php artisan serve` untuk menjalankan projek
-8. Buka browser dan kunjungi link http://127.0.0.1:8000
-9. Login dengan email (admin@gmail.com) dan password (admin123)
-
-Aplikasi siap di gunakan....
 
 
 
